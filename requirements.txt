@@ -1,0 +1,5 @@
+requests>=2.31
+# Optional for live portal automation (Archistar / council portals without an API):
+# playwright>=1.40
+# Optional for LLM orchestration of the natural-language brief:
+# anthropic>=0.39
